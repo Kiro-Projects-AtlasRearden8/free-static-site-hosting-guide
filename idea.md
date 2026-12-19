@@ -1,0 +1,6 @@
+Problem: People starting blogs, portfolios, or small business sites need free static hosting but are confused by fragmented options, hidden limitations, and setup complexity. One realistic example: a nurse-turned-AI-author wants to publish free guides on GitHub Pages but gets stuck on custom domains, SSL, and build configurations.
+Who: Beginner-to-intermediate web publishers: content creators, small business owners, open-source maintainers, and hobbyists who need a free, reliable hosting solution for static sites.
+Today: They cobble together scattered tutorials, often hitting dead ends on DNS configuration, build failures, SSL certificates, and domain mapping. Many give up or pay for cheap shared hosting when free options would suffice.
+Alternatives: GitHub Pages docs – excellent for GitHub-centric users but lacks depth on custom domains, CDN behavior, and alternative Git providers. Cloudflare Pages docs – strong on performance but assumes prior CI/CD knowledge and skips local development workflows.
+Why this wins: A single, beginner-friendly manual comparing GitHub Pages, Cloudflare Pages, GitLab Pages, and Netlify with working examples, step-by-step instructions, and troubleshooting tables. Includes local development workflows, DNS troubleshooting, and migration checklists.
+VERDICT: BUILD
